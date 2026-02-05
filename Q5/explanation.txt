@@ -1,0 +1,2 @@
+This script compares two directories.
+It lists files that exist only in one directory and finds files with the same name but different content.

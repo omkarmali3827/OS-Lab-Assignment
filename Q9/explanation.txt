@@ -1,0 +1,3 @@
+This C program creates multiple child processes using fork().
+The parent process sleeps, causing child processes to become zombies temporarily.
+Later, the parent calls wait() to clean up all zombie processes.

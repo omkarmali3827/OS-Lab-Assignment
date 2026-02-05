@@ -1,0 +1,4 @@
+This script analyzes a log file passed as input.
+It counts total log entries and different log levels.
+It also finds the most recent ERROR and generates a report file.
+

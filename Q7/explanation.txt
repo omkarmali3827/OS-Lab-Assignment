@@ -1,0 +1,1 @@
+This script classifies words into vowel-only, consonant-only, and mixed words using pattern matching.

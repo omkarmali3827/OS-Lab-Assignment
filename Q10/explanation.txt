@@ -1,0 +1,3 @@
+This program demonstrates signal handling in C.
+Child processes send SIGTERM and SIGINT signals to the parent after delays.
+The parent handles each signal and exits gracefully.

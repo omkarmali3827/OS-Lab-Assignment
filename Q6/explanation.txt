@@ -1,0 +1,3 @@
+This script analyzes words from a text file.
+It finds the longest word, shortest word, average word length, and counts unique words.
+

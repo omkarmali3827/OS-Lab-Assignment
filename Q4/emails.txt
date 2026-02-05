@@ -1,0 +1,6 @@
+test@gmail.com
+abc123@yahoo.com
+wrongemail@
+user@domain
+hello123@gmail.com
+test@gmail.com

@@ -1,0 +1,2 @@
+This script extracts valid email addresses using grep and removes duplicates.
+Invalid email addresses are stored separately in another file.

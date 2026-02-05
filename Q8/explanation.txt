@@ -1,0 +1,2 @@
+This script moves files from a directory to a backup folder using background processes.
+Each move runs in parallel and the script waits until all processes finish.
